@@ -1,0 +1,45 @@
+.theme-shell {
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.theme-igo {
+  --primary: #00aae5;
+  --primary-dark: #017dff;
+  --secondary: #017dff;
+  --bg: #f4f9ff;
+  --card: #ffffff;
+  --text: #0b2b3b;
+  --text-light: #0f4d70;
+  --border: #cce9fb;
+}
+
+.theme-igo .sidebar-item.active {
+  background-color: rgba(0, 170, 229, 0.12);
+}
+
+.theme-igo .modal-content.modal-venta.modern,
+.theme-igo .modal-venta .modal-header.modern-header {
+  background: var(--card);
+}
+
+.theme-igo .btn-modern.primary,
+.theme-igo .mp-button.primary,
+.theme-igo .mp-toggle-button.active {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+  box-shadow: 0 12px 30px -18px rgba(1, 125, 255, 0.35);
+}
+
+.theme-igo .btn-modern.primary:hover,
+.theme-igo .mp-button.primary:hover,
+.theme-igo .mp-toggle-button.active:hover {
+  box-shadow: 0 16px 38px -18px rgba(1, 125, 255, 0.35);
+}
+
+.theme-igo .mp-account-card {
+  background: #f4f8ff;
+  box-shadow: 0 8px 24px rgba(1, 125, 255, 0.1);
+}
+

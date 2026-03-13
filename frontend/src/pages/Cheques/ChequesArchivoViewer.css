@@ -1,0 +1,156 @@
+.cheques-archivo-viewer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(10, 13, 15, 0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+  padding: 1rem;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cheques-archivo-viewer-modal {
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 90vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 60px -12px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(226, 227, 231, 0.8);
+  overflow: hidden;
+}
+
+.cheques-archivo-viewer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #F3F4F6;
+  flex-shrink: 0;
+  background: #fff;
+}
+
+.cheques-archivo-viewer-header h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin: 0;
+}
+
+.cheques-archivo-viewer-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: rgba(10, 13, 15, 0.5);
+  cursor: pointer;
+  padding: 0.5rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.cheques-archivo-viewer-close:hover {
+  background: #F9FAFB;
+  color: #0A0D0F;
+}
+
+.cheques-archivo-viewer-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: #f9fafb;
+}
+
+.cheques-archivo-viewer-loading,
+.cheques-archivo-viewer-error {
+  padding: 2rem;
+  color: #6B7280;
+  font-size: 0.9375rem;
+}
+
+.cheques-archivo-viewer-img {
+  max-width: 100%;
+  max-height: calc(90vh - 80px);
+  object-fit: contain;
+  display: block;
+}
+
+.cheques-archivo-viewer-iframe {
+  width: 100%;
+  min-height: 70vh;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.cheques-archivo-viewer-fallback {
+  text-align: center;
+  padding: 2rem;
+}
+
+.cheques-archivo-viewer-fallback p {
+  margin: 0 0 1rem;
+  color: #374151;
+  font-size: 0.9375rem;
+}
+
+.cheques-archivo-viewer-link {
+  color: #10375E;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.cheques-archivo-viewer-link:hover {
+  color: #0d2d4a;
+}
+
+@media (max-width: 768px) {
+  .cheques-archivo-viewer-overlay {
+    padding: 0;
+    align-items: flex-start;
+  }
+
+  .cheques-archivo-viewer-modal {
+    max-width: 100%;
+    max-height: 100vh;
+    border-radius: 0;
+  }
+
+  .cheques-archivo-viewer-header {
+    padding: 0.75rem 1rem;
+    padding-top: max(0.75rem, env(safe-area-inset-top));
+  }
+
+  .cheques-archivo-viewer-header h2 {
+    font-size: 1rem;
+  }
+
+  .cheques-archivo-viewer-body {
+    padding: 0.75rem;
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+
+  .cheques-archivo-viewer-img {
+    max-height: calc(100vh - 70px);
+  }
+
+  .cheques-archivo-viewer-iframe {
+    min-height: 60vh;
+  }
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <script>
+      (function() {
+        'use strict';
+        // Polyfill crítico: Asegurar Request, Response y fetch en TODOS los contextos
+        const getRequest = () => {
+          if (typeof Request !== 'undefined') return Request;
+          if (typeof window !== 'undefined' && window.Request) return window.Request;
+          if (typeof globalThis !== 'undefined' && globalThis.Request) return globalThis.Request;
+          if (typeof self !== 'undefined' && self.Request) return self.Request;
+          return null;
+        };
+        const getResponse = () => {
+          if (typeof Response !== 'undefined') return Response;
+          if (typeof window !== 'undefined' && window.Response) return window.Response;
+          if (typeof globalThis !== 'undefined' && globalThis.Response) return globalThis.Response;
+          if (typeof self !== 'undefined' && self.Response) return self.Response;
+          return null;
+        };
+        const getFetch = () => {
+          if (typeof fetch !== 'undefined') return fetch;
+          if (typeof window !== 'undefined' && window.fetch) return window.fetch;
+          if (typeof globalThis !== 'undefined' && globalThis.fetch) return globalThis.fetch;
+          if (typeof self !== 'undefined' && self.fetch) return self.fetch;
+          return null;
+        };
+        const RequestClass = getRequest();
+        const ResponseClass = getResponse();
+        const fetchFn = getFetch();
+        if (RequestClass) {
+          if (typeof globalThis !== 'undefined') globalThis.Request = RequestClass;
+          if (typeof window !== 'undefined') window.Request = RequestClass;
+          if (typeof self !== 'undefined') self.Request = RequestClass;
+        }
+        if (ResponseClass) {
+          if (typeof globalThis !== 'undefined') globalThis.Response = ResponseClass;
+          if (typeof window !== 'undefined') window.Response = ResponseClass;
+          if (typeof self !== 'undefined') self.Response = ResponseClass;
+        }
+        if (fetchFn) {
+          if (typeof globalThis !== 'undefined') globalThis.fetch = fetchFn;
+          if (typeof window !== 'undefined') window.fetch = fetchFn;
+          if (typeof self !== 'undefined') self.fetch = fetchFn;
+        }
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="/logos/1.png" />
+    <title>Sistema Stock</title>
+    <script type="module" crossorigin src="/assets/index-e135eb01.js"></script>
+    <link rel="stylesheet" href="/assets/index-1b77e9b7.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    
+  </body>
+</html>

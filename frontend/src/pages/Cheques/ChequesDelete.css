@@ -1,0 +1,181 @@
+.cheques-delete .modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(10, 13, 15, 0.4);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.cheques-delete .modal-content {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 520px;
+  max-height: 92vh;
+  overflow: hidden;
+  box-shadow: 0 20px 60px -12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(226, 227, 231, 0.8);
+}
+
+.cheques-delete .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 2.5rem 1.75rem;
+  border-bottom: 1px solid #F3F4F6;
+  flex-shrink: 0;
+  background: #FFFFFF;
+}
+
+.cheques-delete .modal-header h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.cheques-delete .btn-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: rgba(10, 13, 15, 0.5);
+  cursor: pointer;
+  padding: 0.5rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.cheques-delete .btn-close:hover {
+  background: #F9FAFB;
+  color: #0A0D0F;
+}
+
+.cheques-delete .delete-content {
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.cheques-delete .delete-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.75rem;
+}
+
+.cheques-delete .delete-icon svg {
+  font-size: 3.5rem;
+  color: #ef4444;
+  opacity: 0.9;
+}
+
+.cheques-delete .delete-content h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin-bottom: 1.75rem;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+}
+
+.cheques-delete .delete-cheque-info {
+  background-color: #F9FAFB;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.75rem;
+  text-align: left;
+  border: 1px solid #E5E7EB;
+}
+
+.cheques-delete .delete-cheque-info p {
+  margin: 0.625rem 0;
+  color: #374151;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.cheques-delete .delete-cheque-info p:first-child {
+  margin-top: 0;
+}
+
+.cheques-delete .delete-cheque-info p:last-child {
+  margin-bottom: 0;
+}
+
+.cheques-delete .delete-warning {
+  color: #6B7280;
+  font-size: 0.875rem;
+  margin-top: 1.25rem;
+  line-height: 1.5;
+  padding: 0 0.5rem;
+}
+
+.cheques-delete .form-actions {
+  display: flex;
+  gap: 0.875rem;
+  justify-content: flex-end;
+  padding: 1.75rem 2.5rem 2.5rem;
+  border-top: 1px solid #F3F4F6;
+  flex-shrink: 0;
+}
+
+.cheques-delete .btn-cancel {
+  padding: 0.875rem 1.75rem;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 10px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #FFFFFF;
+  color: #374151;
+}
+
+.cheques-delete .btn-delete-confirm {
+  padding: 0.875rem 1.75rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #ef4444;
+  color: #FFFFFF;
+  box-shadow: 0 1px 2px rgba(239, 68, 68, 0.15);
+}
+
+.cheques-delete .btn-delete-confirm:hover:not(:disabled) {
+  background: #dc2626;
+  box-shadow: 0 2px 4px rgba(239, 68, 68, 0.2);
+  transform: translateY(-1px);
+}
+
+.cheques-delete .btn-cancel:disabled,
+.cheques-delete .btn-delete-confirm:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .cheques-delete .form-actions {
+    flex-direction: column-reverse;
+    padding: 1.5rem;
+  }
+  .cheques-delete .btn-cancel,
+  .cheques-delete .btn-delete-confirm {
+    width: 100%;
+  }
+}

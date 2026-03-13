@@ -1,0 +1,118 @@
+.toast {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+  min-width: 320px;
+  max-width: 420px;
+  background: #FFFFFF;
+  border: 1px solid #E2E3E7;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  box-shadow: 0 8px 24px rgba(10, 37, 56, 0.12);
+  z-index: 10000;
+  animation: toastSlideIn 0.3s ease-out;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+@keyframes toastSlideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.toast-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.toast-message {
+  flex: 1;
+  color: #0A0D0F;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.toast-close {
+  flex-shrink: 0;
+  background: transparent;
+  border: none;
+  color: rgba(10, 13, 15, 0.5);
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  width: 24px;
+  height: 24px;
+}
+
+.toast-close:hover {
+  background: rgba(10, 13, 15, 0.05);
+  color: #0A0D0F;
+}
+
+/* Tipos de toast */
+.toast-success {
+  border-left: 4px solid #10b981;
+}
+
+.toast-success .toast-icon {
+  background: rgba(16, 185, 129, 0.1);
+  color: #059669;
+}
+
+.toast-error {
+  border-left: 4px solid #dc2626;
+}
+
+.toast-error .toast-icon {
+  background: rgba(220, 38, 38, 0.1);
+  color: #dc2626;
+}
+
+.toast-warning {
+  border-left: 4px solid #f59e0b;
+}
+
+.toast-warning .toast-icon {
+  background: rgba(245, 158, 11, 0.1);
+  color: #d97706;
+}
+
+.toast-info {
+  border-left: 4px solid #10375E;
+}
+
+.toast-info .toast-icon {
+  background: rgba(16, 55, 94, 0.1);
+  color: #10375E;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .toast {
+    top: 1rem;
+    right: 1rem;
+    left: 1rem;
+    min-width: auto;
+    max-width: none;
+  }
+}
+

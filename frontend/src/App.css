@@ -1,0 +1,12 @@
+/* ============================================
+   APP.CSS - Punto de entrada principal
+   ============================================
+   Importa todos los estilos globales y componentes
+   ============================================ */
+
+/* Estilos globales (reset, variables, utilidades) */
+@import './styles/global.css';
+
+/* Componentes reutilizables */
+@import './styles/components/index.css';
+

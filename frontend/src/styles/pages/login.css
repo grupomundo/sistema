@@ -1,0 +1,156 @@
+/* ============================================
+   PÁGINA: LOGIN
+   ============================================
+   Estilos específicos para Login
+   BEM: .login-*
+   ============================================ */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  padding: 2rem;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 8px 24px rgba(10, 37, 56, 0.12);
+  border: 1px solid #E2E3E7;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-icon {
+  font-size: 2rem;
+  color: #10375E;
+  margin-bottom: 0.75rem;
+}
+
+.login-header h1 {
+  font-size: 1.5rem;
+  color: #0A0D0F;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.login-header p {
+  color: rgba(10, 13, 15, 0.65);
+  font-size: 14px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.login-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin-bottom: 0.625rem;
+  letter-spacing: -0.01em;
+}
+
+.login-input {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #E2E3E7;
+  border-radius: 8px;
+  padding: 0.875rem 1rem;
+  background-color: #FFFFFF;
+  transition: all 0.25s ease;
+}
+
+.login-input:hover {
+  border-color: rgba(10, 37, 56, 0.3);
+}
+
+.login-input:focus-within {
+  border-color: #10375E;
+  box-shadow: 0 0 0 3px rgba(10, 37, 56, 0.1);
+  background-color: #FAFAFA;
+}
+
+.login-input svg {
+  color: #10375E;
+}
+
+.login-input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #0A0D0F;
+}
+
+.login-password-toggle {
+  border: none;
+  background: none;
+  color: rgba(10, 13, 15, 0.65);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: all 0.25s ease;
+}
+
+.login-password-toggle:hover,
+.login-password-toggle:focus-visible {
+  color: #0A0D0F;
+}
+
+.login-button {
+  margin-top: 0.5rem;
+  background: #10375E;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  padding: 0.875rem;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 4px rgba(10, 37, 56, 0.1);
+}
+
+.login-button:hover:not(:disabled) {
+  background: #0d2d4a;
+  box-shadow: 0 4px 8px rgba(10, 37, 56, 0.15);
+  transform: translateY(-1px);
+}
+
+.login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #dc2626;
+  padding: 0.875rem 1.25rem;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 2rem;
+  }
+}
+

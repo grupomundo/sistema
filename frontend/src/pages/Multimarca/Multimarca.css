@@ -1,0 +1,109 @@
+.multimarca-page {
+  padding: 3rem 2rem;
+  background-color: #FFFFFF;
+  min-height: 100vh;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.page-header-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.page-header h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.page-subtitle {
+  font-size: 0.9375rem;
+  color: #0A0D0F;
+  opacity: 0.6;
+  margin: 0;
+  margin-left: 2.5rem;
+  font-weight: 400;
+}
+
+.page-icon {
+  font-size: 2rem;
+  color: #10375E;
+}
+
+.header-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-refresh {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.5rem;
+  background: #FFFFFF;
+  border: 1px solid #E2E3E7;
+  border-radius: 10px;
+  color: #0A0D0F;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-refresh:hover:not(:disabled) {
+  background: #E2E3E7;
+  border-color: #10375E;
+}
+
+.btn-refresh:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  background: #10375E;
+  border: none;
+  border-radius: 10px;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 4px rgba(16, 55, 94, 0.1);
+}
+
+.btn-primary:hover {
+  background: #0d2d4a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(16, 55, 94, 0.15);
+}
+

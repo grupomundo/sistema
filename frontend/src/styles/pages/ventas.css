@@ -1,0 +1,18 @@
+/* ============================================
+   PÁGINA: VENTAS
+   ============================================
+   Estilos específicos para Ventas
+   BEM: .ventas-*
+   ============================================ */
+
+.ventas-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background-color: #FFFFFF;
+  min-height: 100vh;
+}
+
+/* Nota: Este archivo está vacío en el original.
+   Se crea la estructura base para futuras implementaciones. */
+

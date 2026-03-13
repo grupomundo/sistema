@@ -1,0 +1,168 @@
+.iphone-info-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(10, 13, 15, 0.4);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.iphone-info-modal-content {
+  background-color: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 20px 60px -12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(226, 227, 231, 0.8);
+}
+
+.iphone-info-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #f3f4f6;
+  flex-shrink: 0;
+}
+
+.iphone-info-modal-header h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0a0d0f;
+  margin: 0;
+}
+
+.iphone-info-modal-header .btn-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: rgba(10, 13, 15, 0.5);
+  cursor: pointer;
+  padding: 0.5rem;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+}
+
+.iphone-info-modal-header .btn-close:hover {
+  background: #f9fafb;
+  color: #0a0d0f;
+}
+
+.iphone-info-modal-body {
+  padding: 1.25rem 1.5rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.iphone-info-modal-block {
+  margin-bottom: 1.25rem;
+}
+
+.iphone-info-modal-block:last-child {
+  margin-bottom: 0;
+}
+
+.iphone-info-modal-block-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #0a0d0f;
+  margin: 0 0 0.25rem 0;
+}
+
+.iphone-info-modal-subtitle {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0 0 0.75rem 0;
+}
+
+.iphone-info-modal-section {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  margin: 0 0 0.5rem 0;
+  padding-bottom: 0.25rem;
+}
+
+.iphone-info-modal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 0.9375rem;
+}
+
+.iphone-info-modal-row:last-child {
+  border-bottom: none;
+}
+
+.iphone-info-modal-label {
+  color: #6b7280;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.iphone-info-modal-value {
+  color: #0a0d0f;
+  text-align: right;
+  word-break: break-word;
+}
+
+.iphone-info-modal-actions {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #f3f4f6;
+  flex-shrink: 0;
+}
+
+.iphone-info-modal-actions .btn-cancel {
+  width: 100%;
+  padding: 0.75rem 1.25rem;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  background: #fff;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+.iphone-info-modal-actions .btn-cancel:hover {
+  background: #f9fafb;
+  border-color: #d1d5db;
+  color: #0a0d0f;
+}
+
+@media (max-width: 768px) {
+  .iphone-info-modal-content {
+    max-height: 85vh;
+  }
+
+  .iphone-info-modal-body {
+    padding: 1rem 1.25rem;
+  }
+
+  .iphone-info-modal-actions {
+    padding: 1rem 1.25rem;
+  }
+}

@@ -1,0 +1,13 @@
+/* ============================================
+   COMPONENTES CSS - ÍNDICE
+   ============================================
+   Importa todos los componentes reutilizables
+   ============================================ */
+
+@import './buttons.css';
+@import './modals.css';
+@import './forms.css';
+@import './cards.css';
+@import './page-header.css';
+@import './filters.css';
+

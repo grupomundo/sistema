@@ -1,0 +1,235 @@
+/* ============================================
+   PÁGINA: SEÑAS
+   ============================================
+   Estilos específicos para Señas
+   BEM: .senas-*
+   ============================================ */
+
+.senas-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background-color: #FFFFFF;
+  min-height: 100vh;
+}
+
+/* Buscador */
+.senas-search {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+  border: 1px solid #E2E3E7;
+  box-shadow: none;
+}
+
+/* Grid de Señas */
+.senas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.senas-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  border: 1px solid #E2E3E7;
+  transition: all 0.25s ease;
+  border-left: 3px solid #10375E;
+  box-shadow: none;
+}
+
+.senas-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 55, 94, 0.08);
+  border-color: #10375E;
+}
+
+.senas-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #E2E3E7;
+  gap: 1rem;
+}
+
+.senas-card-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.senas-card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.senas-btn-edit,
+.senas-btn-delete {
+  background: transparent;
+  border: 1px solid #E2E3E7;
+  color: rgba(10, 13, 15, 0.6);
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  width: 36px;
+  height: 36px;
+  font-size: 1rem;
+}
+
+.senas-btn-edit:hover {
+  background: rgba(16, 55, 94, 0.1);
+  color: #10375E;
+  border-color: #10375E;
+}
+
+.senas-btn-delete:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: #dc2626;
+  border-color: #dc2626;
+}
+
+.senas-id-fecha {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.senas-card-header h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.senas-fecha {
+  font-size: 0.875rem;
+  color: rgba(10, 13, 15, 0.65);
+}
+
+.senas-monto {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #10375E;
+  white-space: nowrap;
+  letter-spacing: -0.02em;
+}
+
+.senas-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.senas-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.senas-info-label {
+  font-weight: 500;
+  color: rgba(10, 13, 15, 0.65);
+}
+
+.senas-info-value {
+  color: #0A0D0F;
+  font-weight: 500;
+  text-align: right;
+}
+
+.senas-cliente-section {
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #E2E3E7;
+}
+
+.senas-cliente-section strong {
+  font-size: 0.875rem;
+  color: #0A0D0F;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.senas-cliente-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Formulario de seña */
+.senas-form {
+  padding: 2rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.senas-btn-secondary-inline {
+  background: #FFFFFF;
+  color: #0A0D0F;
+  border: 1px solid #E2E3E7;
+  padding: 0.875rem 1rem;
+  font-size: 0.875rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.senas-btn-secondary-inline:hover {
+  background: #F5F5F5;
+  border-color: #10375E;
+  color: #10375E;
+}
+
+.senas-modal-warning {
+  background: rgba(239, 68, 68, 0.1);
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  margin: 1rem 0;
+}
+
+.senas-modal-warning strong {
+  color: #dc2626;
+}
+
+.senas-modal-warning-text {
+  color: #dc2626 !important;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .senas-page {
+    padding: 1rem;
+  }
+
+  .senas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .senas-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .senas-monto {
+    font-size: 1.25rem;
+  }
+}
+

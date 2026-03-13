@@ -1,0 +1,52 @@
+/* ============================================
+   COMPONENTE: PAGE HEADER
+   ============================================
+   Estilos para encabezados de página reutilizables
+   Prefijo: .page-header-*
+   ============================================ */
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.page-header-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.page-header h1 {
+  font-size: 1.75rem !important;
+  font-weight: 600;
+  color: #0A0D0F;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.page-subtitle {
+  font-size: 0.9375rem;
+  color: #0A0D0F;
+  opacity: 0.6;
+  margin: 0;
+  margin-left: 2.5rem;
+  font-weight: 400;
+}
+
+.page-icon {
+  color: #10375E;
+  font-size: 1.75rem;
+}
+
+.page-header-actions {
+  display: flex;
+  gap: 1rem;
+}
+

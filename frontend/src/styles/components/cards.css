@@ -1,0 +1,48 @@
+/* ============================================
+   COMPONENTE: CARDS
+   ============================================
+   Estilos para tarjetas reutilizables
+   Prefijo: .card-*
+   ============================================ */
+
+.card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  border: 1px solid #E2E3E7;
+  box-shadow: none;
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(16, 55, 94, 0.08);
+  border-color: #10375E;
+  transform: translateY(-2px);
+}
+
+.card-header {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #E2E3E7;
+}
+
+.card-header h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card-footer {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #E2E3E7;
+}
+

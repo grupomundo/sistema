@@ -1,0 +1,230 @@
+/* ============================================
+   COMPONENTE: BUTTONS
+   ============================================
+   Estilos para todos los botones reutilizables
+   Prefijo: .btn-*
+   ============================================ */
+
+/* Botón primario */
+.btn-primary {
+  background: #10375E;
+  color: #FFFFFF;
+  border: none;
+  padding: 0.875rem 1.75rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 4px rgba(16, 55, 94, 0.1);
+}
+
+.btn-primary:hover {
+  background: #0d2d4a;
+  box-shadow: 0 4px 8px rgba(16, 55, 94, 0.15);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Botón secundario/refresh */
+.btn-refresh {
+  background: #FFFFFF;
+  color: #0A0D0F;
+  border: 1px solid #E2E3E7;
+  padding: 0.875rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.btn-refresh:hover {
+  background: #E2E3E7;
+  border-color: #10375E;
+  color: #0A0D0F;
+}
+
+.btn-refresh:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Botón secundario genérico */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.875rem 1.75rem;
+  border: 1px solid #E2E3E7;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: #FFFFFF;
+  color: #0A0D0F;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  border-color: #10375E;
+  color: #0A0D0F;
+  background: #E2E3E7;
+}
+
+.btn-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Botón de cancelar */
+.btn-cancel {
+  padding: 0.875rem 2rem;
+  border: 1px solid #E2E3E7;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  color: rgba(10, 13, 15, 0.7);
+}
+
+.btn-cancel:hover {
+  background: #F5F5F5;
+  border-color: rgba(10, 13, 15, 0.2);
+  color: #0A0D0F;
+}
+
+.btn-cancel:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Botón de submit */
+.btn-submit {
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 13, 15, 0.9);
+  color: #FFFFFF;
+  border-color: rgba(10, 13, 15, 0.9);
+}
+
+.btn-submit:hover:not(:disabled) {
+  background: #0A0D0F;
+  border-color: #0A0D0F;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(10, 13, 15, 0.15);
+}
+
+.btn-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Botón de cerrar */
+.btn-close {
+  background: transparent;
+  border: 1px solid #E2E3E7;
+  font-size: 1.25rem;
+  color: rgba(10, 13, 15, 0.6);
+  cursor: pointer;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  width: 36px;
+  height: 36px;
+}
+
+.btn-close:hover {
+  background: #E2E3E7;
+  color: #0A0D0F;
+  border-color: rgba(10, 13, 15, 0.2);
+}
+
+/* Botón de acción (icono) */
+.btn-action {
+  border: 1px solid #E2E3E7;
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  padding: 0.5rem 0.625rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0A0D0F;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-action:hover {
+  background-color: #E2E3E7;
+  border-color: #10375E;
+}
+
+.btn-action.btn-delete {
+  border-color: rgba(239, 68, 68, 0.4);
+  color: var(--danger);
+}
+
+.btn-action.btn-delete:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+/* Botón de eliminar */
+.btn-delete {
+  background: #dc2626;
+  color: #FFFFFF;
+  border-color: #dc2626;
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-delete:hover:not(:disabled) {
+  background: #b91c1c;
+  border-color: #b91c1c;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(220, 38, 38, 0.15);
+}
+
+.btn-delete:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+

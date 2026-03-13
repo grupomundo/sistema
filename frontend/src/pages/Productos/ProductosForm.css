@@ -1,0 +1,52 @@
+/* Estilos compartidos para formularios de crear y editar */
+
+.required {
+  color: #ef4444;
+}
+
+.input-error {
+  border-color: #ef4444 !important;
+}
+
+.error-text {
+  display: block;
+  color: #ef4444;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.loading-container {
+  padding: 2rem;
+  text-align: center;
+}
+
+.loading-container .loading {
+  color: rgba(10, 13, 15, 0.6);
+  font-size: 1.125rem;
+}
+
+.producto-imagen-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.producto-imagen-preview {
+  width: 100%;
+  height: 200px;
+  border: 1px solid #E2E3E7;
+  border-radius: 10px;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: rgba(10, 13, 15, 0.6);
+  font-size: 0.875rem;
+}
+
+.producto-imagen-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

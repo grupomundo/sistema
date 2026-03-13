@@ -1,0 +1,125 @@
+/* ============================================
+   PÁGINA: CLIENTES
+   ============================================
+   Estilos específicos para Clientes
+   BEM: .clientes-*
+   ============================================ */
+
+.clientes-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background-color: #FFFFFF;
+  min-height: 100vh;
+}
+
+/* Buscador */
+.clientes-search {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+  border: 1px solid #E2E3E7;
+  box-shadow: none;
+}
+
+/* Grid de Clientes */
+.clientes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.clientes-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  border: 1px solid #E2E3E7;
+  transition: all 0.25s ease;
+  border-left: 3px solid #10375E;
+  box-shadow: none;
+}
+
+.clientes-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 55, 94, 0.08);
+  border-color: #10375E;
+}
+
+.clientes-card-header {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #E2E3E7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.clientes-card-header h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.clientes-card-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.clientes-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.clientes-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.clientes-info-label {
+  font-weight: 500;
+  color: rgba(10, 13, 15, 0.65);
+  flex-shrink: 0;
+}
+
+.clientes-info-value {
+  color: #0A0D0F;
+  text-align: right;
+  flex: 1;
+  word-break: break-word;
+}
+
+/* Formulario de cliente */
+.clientes-form {
+  padding: 2rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .clientes-page {
+    padding: 1rem;
+  }
+
+  .clientes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .page-header-actions button {
+    width: 100%;
+  }
+}
+

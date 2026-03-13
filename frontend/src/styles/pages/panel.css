@@ -1,0 +1,178 @@
+/* ============================================
+   PÁGINA: PANEL
+   ============================================
+   Estilos específicos para Panel
+   BEM: .panel-*
+   ============================================ */
+
+.panel-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background-color: #FFFFFF;
+  min-height: 100vh;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.panel-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.25s ease;
+  border: 1px solid #E2E3E7;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+.panel-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #10375E;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.panel-card:hover {
+  transform: translateY(-2px);
+  border-color: #10375E;
+  box-shadow: 0 4px 12px rgba(16, 55, 94, 0.08);
+}
+
+.panel-card:hover::before {
+  transform: scaleX(1);
+}
+
+.panel-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: relative;
+}
+
+.panel-card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  transition: all 0.25s ease;
+  background-color: #E2E3E7 !important;
+}
+
+.panel-card:hover .panel-card-icon {
+  transform: translateY(-2px);
+  background-color: #10375E !important;
+  color: #FFFFFF !important;
+}
+
+.panel-card-info {
+  flex: 1;
+  padding-right: 2.5rem;
+  padding-bottom: 0.5rem;
+  min-height: 60px;
+}
+
+.panel-card-info h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.panel-card-info p {
+  font-size: 0.875rem;
+  color: #0A0D0F;
+  opacity: 0.65;
+  line-height: 1.6;
+  margin: 0;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  font-weight: 400;
+}
+
+.panel-card-arrow {
+  position: absolute;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: #E2E3E7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: #0A0D0F;
+  opacity: 0.5;
+  transition: all 0.25s ease;
+}
+
+.panel-card:hover .panel-card-arrow {
+  background-color: #10375E;
+  color: #FFFFFF;
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .panel-page {
+    padding: 2rem 1.5rem;
+  }
+
+  .panel-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .panel-card {
+    padding: 1.5rem;
+  }
+
+  .panel-card-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.375rem;
+  }
+
+  .panel-card-info h3 {
+    font-size: 1.0625rem;
+  }
+
+  .panel-card-info p {
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .panel-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .panel-card {
+    padding: 1.25rem;
+  }
+
+  .panel-card-icon {
+    width: 44px;
+    height: 44px;
+  }
+}
+

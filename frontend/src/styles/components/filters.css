@@ -1,0 +1,136 @@
+/* ============================================
+   COMPONENTE: FILTERS
+   ============================================
+   Estilos para filtros reutilizables
+   Prefijo: .filter-*
+   ============================================ */
+
+.filters-container {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+  border: 1px solid #E2E3E7;
+  box-shadow: none;
+}
+
+.filters-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.filter-icon {
+  color: #10375E;
+  font-size: 1.25rem;
+}
+
+.filters-header h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+.btn-clear-filters {
+  margin-left: auto;
+  padding: 0.625rem 1.25rem;
+  background: #FFFFFF;
+  color: #0A0D0F;
+  border: 1px solid #E2E3E7;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-clear-filters:hover {
+  background: #E2E3E7;
+  border-color: #10375E;
+}
+
+.filters-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filter-group label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.filter-input,
+.filter-select {
+  padding: 0.875rem 1rem;
+  border: 1px solid #E2E3E7;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #FFFFFF;
+  color: #0A0D0F;
+  transition: all 0.25s ease;
+}
+
+.filter-input:hover,
+.filter-select:hover {
+  border-color: rgba(16, 55, 94, 0.3);
+}
+
+.filter-input:focus,
+.filter-select:focus {
+  outline: none;
+  border-color: #10375E;
+  box-shadow: 0 0 0 3px rgba(16, 55, 94, 0.1);
+  background-color: #FAFAFA;
+}
+
+.filter-input {
+  width: 100%;
+}
+
+/* Search box */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-light);
+  font-size: 1.125rem;
+  z-index: 1;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.875rem 1rem 0.875rem 2.5rem;
+  border: 1px solid #E2E3E7;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #FFFFFF;
+  color: #0A0D0F;
+  transition: all 0.25s ease;
+}
+
+.search-input:hover {
+  border-color: rgba(16, 55, 94, 0.3);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #10375E;
+  box-shadow: 0 0 0 3px rgba(16, 55, 94, 0.1);
+  background-color: #FAFAFA;
+}
+

@@ -1,0 +1,141 @@
+/* ============================================
+   GLOBAL STYLES - Sistema de Estilos Base
+   ============================================
+   Este archivo contiene:
+   - Reset CSS
+   - Variables CSS globales
+   - Utilidades base
+   - Animaciones globales
+   ============================================ */
+
+/* Importar fuente Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ============================================
+   VARIABLES CSS GLOBALES
+   ============================================ */
+:root {
+  /* Colores primarios - Azul minimalista */
+  --primary: #10375E;
+  --primary-dark: #0d2d4a;
+  --primary-light: #16426e;
+  --primary-bg: rgba(10, 37, 56, 0.05);
+  
+  /* Colores neutros profesionales */
+  --secondary: rgba(10, 13, 15, 0.65);
+  --success: #10b981;
+  --danger: #dc2626;
+  --warning: #f59e0b;
+  --info: #0A2538;
+  
+  /* Fondos y superficies - Minimalista */
+  --bg: #FFFFFF;
+  --bg-secondary: #E2E3E7;
+  --card: #FFFFFF;
+  --card-hover: #FAFAFA;
+  
+  /* Texto - Minimalista */
+  --text: #0A0D0F;
+  --text-secondary: rgba(10, 13, 15, 0.65);
+  --text-light: rgba(10, 13, 15, 0.6);
+  --text-muted: rgba(10, 13, 15, 0.5);
+  
+  /* Bordes y divisores - Minimalista */
+  --border: #E2E3E7;
+  --border-light: #E2E3E7;
+  --border-dark: rgba(10, 37, 56, 0.2);
+  
+  /* Sombras sutiles y minimalistas */
+  --shadow: none;
+  --shadow-sm: 0 2px 4px rgba(10, 37, 56, 0.05);
+  --shadow-md: 0 4px 12px rgba(10, 37, 56, 0.08);
+  --shadow-lg: 0 8px 24px rgba(10, 37, 56, 0.12);
+  
+  /* Espaciado */
+  --radius: 8px;
+  --radius-sm: 6px;
+  --radius-lg: 12px;
+  
+  /* Transiciones */
+  --transition: all 0.25s ease;
+}
+
+/* ============================================
+   RESET Y BASE
+   ============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FFFFFF;
+  color: #0A0D0F;
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+}
+
+/* ============================================
+   UTILIDADES GLOBALES
+   ============================================ */
+
+/* Estados de carga y vacío */
+.global-loading {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-light);
+}
+
+.global-error-message {
+  background: rgba(239, 68, 68, 0.1);
+  color: #dc2626;
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  margin: 1rem 0;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.global-empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: rgba(10, 13, 15, 0.6);
+}
+
+.global-empty-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  opacity: 0.4;
+  color: rgba(10, 13, 15, 0.4);
+}
+
+.global-empty-subtitle {
+  font-size: 13px;
+  margin-top: 0.5rem;
+  color: rgba(10, 13, 15, 0.6);
+}
+
+/* ============================================
+   ANIMACIONES GLOBALES
+   ============================================ */
+@keyframes global-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.global-spinning {
+  animation: global-spin 1s linear infinite;
+}
+

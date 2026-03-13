@@ -1,0 +1,226 @@
+/* ============================================
+   PÁGINA: MULTIMARCA LIST
+   ============================================
+   Estilos específicos para Lista de Multimarca
+   BEM: .multimarca-list-*
+   ============================================ */
+
+.multimarca-list-container {
+  width: 100%;
+}
+
+.multimarca-list-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.multimarca-list-card {
+  background: var(--card);
+  border-radius: 0.5rem;
+  padding: 1.25rem 1.25rem 0.375rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.multimarca-list-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.multimarca-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.multimarca-list-header h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0;
+}
+
+.multimarca-list-estado {
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.multimarca-list-estado-disponible {
+  background-color: rgba(34, 197, 94, 0.1);
+  color: #22c55e;
+}
+
+.multimarca-list-estado-vendido {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.multimarca-list-estado-reservado {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.multimarca-list-estado-en-reparacion {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: #16426e;
+}
+
+.multimarca-list-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.multimarca-list-info-row {
+  display: flex !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 0.125rem !important;
+}
+
+.multimarca-list-info-label {
+  font-size: 0.875rem;
+  color: var(--text-light);
+  font-weight: 500;
+  text-align: left !important;
+  flex-shrink: 0 !important;
+}
+
+.multimarca-list-info-value {
+  font-size: 0.875rem;
+  color: var(--text);
+  font-weight: 600;
+  text-align: left !important;
+  flex: 0 0 auto !important;
+  margin-left: 0 !important;
+  width: auto !important;
+}
+
+.multimarca-list-info-value.precio {
+  color: #16426e;
+  font-size: 6px;
+}
+
+.multimarca-list-precios {
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.multimarca-list-precios-sucursal {
+  margin-top: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.multimarca-list-precio-label {
+  font-size: 0.875rem;
+  color: var(--text-light);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.multimarca-list-precios-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.multimarca-list-precio-sucursal-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  background-color: var(--background);
+  border-radius: 0.375rem;
+}
+
+.multimarca-list-sucursal-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.multimarca-list-precios-sucursal-detalle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--text-light);
+}
+
+.multimarca-list-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  justify-content: flex-end;
+}
+
+.multimarca-list-btn-precios {
+  color: #10b981;
+}
+
+.multimarca-list-btn-precios:hover {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.multimarca-list-btn-edit {
+  color: #f59e0b;
+}
+
+.multimarca-list-btn-edit:hover {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.multimarca-list-btn-delete {
+  color: #ef4444;
+}
+
+.multimarca-list-btn-delete:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .multimarca-list-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .multimarca-list-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .multimarca-list-info-value.precio {
+    font-size: 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .multimarca-list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .multimarca-list-info-value.precio {
+    font-size: 5px;
+  }
+}
+

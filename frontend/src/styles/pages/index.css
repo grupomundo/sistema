@@ -1,0 +1,22 @@
+/* ============================================
+   PÁGINAS CSS - ÍNDICE
+   ============================================
+   Importa todos los estilos de páginas
+   ============================================ */
+
+@import './dashboard.css';
+@import './login.css';
+@import './clientes.css';
+@import './caja.css';
+@import './panel.css';
+@import './productos.css';
+@import './presupuestos.css';
+@import './garantias.css';
+@import './senas.css';
+@import './configuracion.css';
+@import './mercadopago.css';
+@import './usuarios.css';
+@import './sucursales.css';
+@import './iphones-list.css';
+@import './multimarca-list.css';
+

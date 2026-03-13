@@ -1,0 +1,166 @@
+/* ============================================
+   PÁGINA: GARANTÍAS
+   ============================================
+   Estilos específicos para Garantías
+   BEM: .garantias-*
+   ============================================ */
+
+.garantias-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  background-color: #FFFFFF;
+  min-height: 100vh;
+}
+
+/* Grid de Garantías */
+.garantias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.garantias-card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 1.75rem;
+  border: 1px solid #E2E3E7;
+  transition: all 0.25s ease;
+  border-left: 3px solid #10375E;
+  box-shadow: none;
+}
+
+.garantias-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 55, 94, 0.08);
+  border-color: #10375E;
+}
+
+.garantias-card-header {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #E2E3E7;
+}
+
+.garantias-titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.garantias-titulo h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0A0D0F;
+  margin: 0;
+  flex: 1;
+  letter-spacing: -0.01em;
+}
+
+.garantias-estado-badge {
+  padding: 0.375rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.garantias-estado-badge.activa {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+}
+
+.garantias-estado-badge.por-vencer {
+  background-color: rgba(245, 158, 11, 0.1);
+  color: #f59e0b;
+}
+
+.garantias-estado-badge.vencida {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.garantias-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.garantias-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  font-size: 0.875rem;
+}
+
+.garantias-info-label {
+  font-weight: 500;
+  color: rgba(10, 13, 15, 0.65);
+  flex-shrink: 0;
+}
+
+.garantias-info-value {
+  color: #0A0D0F;
+  text-align: right;
+  flex: 1;
+  word-break: break-word;
+}
+
+.garantias-text-danger {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.garantias-text-warning {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.garantias-dias-restantes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #E2E3E7;
+  border-radius: 10px;
+  margin-top: 0.75rem;
+}
+
+.garantias-dias-label {
+  font-weight: 600;
+  color: #0A0D0F;
+  font-size: 0.875rem;
+}
+
+.garantias-dias-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #10375E;
+  letter-spacing: -0.02em;
+}
+
+.garantias-dias-value.text-warning {
+  color: #f59e0b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .garantias-page {
+    padding: 1rem;
+  }
+
+  .garantias-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .garantias-titulo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
